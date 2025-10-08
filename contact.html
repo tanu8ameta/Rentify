@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/index.css" />
+  <link rel="stylesheet" href="./css/contact.css">
+  <link rel="stylesheet" href="./css/nav.css">
+  <!-- <link rel="stylesheet" href="./css/dummy.css"> -->
+</head>
+<body>
+    <section class="main">
+         <!-- NAVBAR -->
+    <nav class="navbar">
+  <figure class="logo">
+    <img src="./images/renting-high-resolution-logo-transparent.png" alt="logo" />
+  </figure>
+
+  <ul class="nav-links">
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Properties</a></li>
+    <li><a href="#">Login</a></li>
+    
+
+  </ul>
+
+  <div class="nav-icons">
+    <span class="user-icon" onclick="handleNavbar()"><i class="fa-solid fa-user"></i></span>
+
+    <div id="nav_pop" style="display: none">
+      <ul>
+        <li><a href="userprofile.html">Update Profile</a></li>
+        <li><a href="updatepass.html">Update Password</a></li>
+        <li><a href="">LOGOUT</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sidebar (mobile) -->
+  <div id="sidebar">
+    <button id="close_sidebar" onclick="handleHamburger()">✕</button>
+
+    <figure class="logo">
+      <img src="./images/renting-high-resolution-logo-transparent.png" alt="logo" />
+    </figure>
+
+    <ul class="nav-links">
+      <li><a href="home.html" class="active">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="productlisting.html">Properties</a></li>
+      <li><a href="./Auth/login.html">Login</a></li>
+      <li><a href="userprofile.html">Update profile</a></li>
+        <li><a href="updatepass.html">Update password</a></li>
+        <li><a href="updatepass.html">LOGOUT</a></li>
+    </ul>
+
+    <!-- <div class="nav-icons">
+      <span class="user-icon"><i class="fa-solid fa-user"></i></span>
+    </div> -->
+  </div>
+
+  <button class="btn-hamburger" onclick="handleHamburger()">&#9776;</button>
+</nav>
+
+
+      <!-- CONTACT-HERO -->
+      <section class="contact-section">
+        <div class="contact-header">
+          <h2>Contact Us — Find Your Ideal Space Today</h2>
+          <p>From cozy apartments to shared homes, we’ll help you every step of the way.</p>
+        </div>
+      
+        <div class="contact-container">
+          <!-- Contact Form -->
+          <div class="contact-form">
+            <h3>Contact Us</h3>
+            <form id="contactForm">
+              <input type="text" name="name" placeholder="NAME" required />
+              <input type="email" name="email" placeholder="EMAIL" required />
+              <input type="tel" name="phone" placeholder="PHONE" pattern="[0-9]{10}" required />
+              <textarea name="message" placeholder="YOUR MESSAGE" rows="5" required></textarea>
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+          </div>
+      
+          <!-- Contact Info + Illustration -->
+          <div class="contact-info">
+            <iframe src="https://lottie.host/embed/8014de87-818e-467a-a3fe-4e17ff5d4584/c9cXxhPhju.lottie" class="contact-illustration"></iframe>
+            <ul>
+              <li><strong><i class="fa-solid fa-envelope"></i>Drop a mail</strong><br>Abc@gmail.com</li>
+              <li><strong><i class="fa-solid fa-phone-volume"></i> Contact Us</strong><br>+91-123457890</li>
+              <li><strong><i class="fa-brands fa-whatsapp"></i> For Enquiry</strong><br>+91-123457890</li>
+              <li><strong><i class="fa-solid fa-location-dot"></i> Visit Us</strong><br>4 near metro station, Jaipur</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    <footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <figure>
+        <img src="./images/renting-high-resolution-logo-transparent.png" alt="Rentify-Logo"> 
+      </figure>                                                 
+      <p class="footer-title">Subscribe</p>
+      <p>Find your perfect ideal space with us</p>
+      <form class="subscribe-form">
+        <input type="email" placeholder="Enter your email" />
+        <button type="submit"><i class="fa fa-paper-plane"></i></button>
+        
+      </form>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Support</p>
+      <ul>
+        <li>Jaipur, Rajasthan INDIA.</li>
+        <li>QuickPick@gmail.com<li>
+        <li>+88015-88888-9999</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Account</p>
+      <ul>
+        <li><a href="userprofile.html">My Account</a></li>
+        <li><a href="./Auth/login.html">Login / Register</a></li>
+        <li><a href="productlisting.html">Listing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Quick Link</p>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="productlisting.html">Properties</a></li>
+        <li><a href="./Auth/login.html">Login</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+  
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Copyright Rentify 2025. All rights reserved</p>
+  </div>
+</footer>   
+    
+    </section>
+    <script src="./js/script.js"></script>
+    <script src="./js/nav.js"></script>
+</body>
+</html>

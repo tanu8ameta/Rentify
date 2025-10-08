@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2FA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/nav.css">
+</head>
+<body>
+    <section class="main">
+        <!-- NAVBAR -->
+   <nav class="navbar">
+  <figure class="logo">
+    <img src="../images/renting-high-resolution-logo-transparent.png" alt="logo" />
+  </figure>
+
+  <ul class="nav-links">
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Properties</a></li>
+    <li><a href="#">Login</a></li>
+    
+
+  </ul>
+
+  <div class="nav-icons">
+    <span class="user-icon" onclick="handleNavbar()"><i class="fa-solid fa-user"></i></span>
+
+    <div id="nav_pop" style="display: none">
+      <ul>
+        <li><a href="userprofile.html">Update Profile</a></li>
+        <li><a href="updatepass.html">Update Password</a></li>
+        <li><a href="">LOGOUT</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sidebar (mobile) -->
+  <div id="sidebar">
+    <button id="close_sidebar" onclick="handleHamburger()">✕</button>
+
+    <figure class="logo">
+      <img src="../images/renting-high-resolution-logo-transparent.png" alt="logo" />
+    </figure>
+
+   <ul class="nav-links">
+      <li><a href="../home.html" class="active">Home</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a href="../productlisting.html">Properties</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="../userprofile.html">Update profile</a></li>
+        <li><a href="../updatepass.html">Update password</a></li>
+        <li><a href="#">LOGOUT</a></li>
+    </ul>
+
+    <!-- <div class="nav-icons">
+      <span class="user-icon"><i class="fa-solid fa-user"></i></span>
+    </div> -->
+  </div>
+
+  <button class="btn-hamburger" onclick="handleHamburger()">&#9776;</button>
+</nav>
+
+    <section class="login-wrapper">
+        <figure>
+          <img src="../images/key.jpg" alt="cart-image" />
+        </figure>
+        <div class="login-form">
+          <form>
+            <div class="form-heading">
+            <h3>Login To Rentify</h3>
+            <p>Enter your details below</p>
+            </div>
+            <fieldset>
+              <label>Email ID :</label>
+              <i id="fa_envelope" class="fa-solid fa-envelope"></i>
+              <input type="text" class="inp" placeholder="Email ID" />
+            </fieldset>
+            <fieldset>
+              <label for="">Password :</label>
+              <i id="fa_key" class="fa-solid fa-key"></i>
+              <input
+                class="inp"
+                type="password"
+                id="input_password"
+                placeholder="Password"
+              />
+              <i
+                id="fa_eye"
+                class="fa fa-eye-slash"
+                onclick="handleEyePassword(this)"
+              ></i>
+            </fieldset>
+            <button class="btn-secondary btn">Login</button>
+            
+
+
+           
+
+            <section class="forgot-section">
+              <a href="./forgotpass.html">forgot password</a>
+              </section>
+              <div class="or">
+                <hr >OR <hr>
+              </div>
+            <div class="have-account">
+              <p>Don't have an Account ?</p><a href="./signup.html">SignUp</a>
+            </div>
+          </form>
+        </div>
+      </section>
+    </section>
+    <script src="../js/login.js"></script>
+    <script src="../js/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="./css/propertydetails.css">
+    <link rel="stylesheet" href="./css/nav.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+     <!-- NAVBAR -->
+  <nav class="navbar">
+  <figure class="logo">
+    <img src="./images/renting-high-resolution-logo-transparent.png" alt="logo" />
+  </figure>
+
+  <ul class="nav-links">
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Properties</a></li>
+    <li><a href="#">Login</a></li>
+    
+
+  </ul>
+
+  <div class="nav-icons">
+    <span class="user-icon" onclick="handleNavbar()"><i class="fa-solid fa-user"></i></span>
+
+    <div id="nav_pop" style="display: none">
+      <ul>
+        <li><a href="userprofile.html">Update Profile</a></li>
+        <li><a href="updatepass.html">Update Password</a></li>
+        <li><a href="">LOGOUT</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sidebar (mobile) -->
+  <div id="sidebar">
+    <button id="close_sidebar" onclick="handleHamburger()">✕</button>
+
+    <figure class="logo">
+      <img src="./images/renting-high-resolution-logo-transparent.png" alt="logo" />
+    </figure>
+
+    <ul class="nav-links">
+      <li><a href="home.html" class="active">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="productlisting.html">Properties</a></li>
+      <li><a href="./Auth/login.html">Login</a></li>
+      <li><a href="userprofile.html">Update profile</a></li>
+        <li><a href="updatepass.html">Update password</a></li>
+        <li><a href="updatepass.html">LOGOUT</a></li>
+    </ul>
+
+    <!-- <div class="nav-icons">
+      <span class="user-icon"><i class="fa-solid fa-user"></i></span>
+    </div> -->
+  </div>
+
+  <button class="btn-hamburger" onclick="handleHamburger()">&#9776;</button>
+</nav>
+
+
+
+    <section id="product_details">
+        <main>
+            <section class="image-viewer">
+                <div class="image-slider">
+                    <figure><img src="./images/sl-1.png" alt=""></figure>
+                    <figure><img src="./images/sl-2.png" alt=""></figure>
+                    <figure><img src="./images/sl-3.png" alt=""></figure>
+                    <figure><img src="./images/sl-4.png" alt=""></figure>
+                    <figure><img src="./images/sl-5.png" alt=""></figure>
+                    <figure><img src="./images/sl-1.png" alt=""></figure>
+                </div>
+                <div class="image-display">
+                    <figure><img  id="main_image" src="./images/hero.jpg" alt=""></figure>
+                </div>
+            </section>
+            <section class="product-form">
+                <h3>Light and Modern House</h3>
+                <div class="rating">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i> 
+
+                </div>
+                <p class="price">₹ 12000/-</p>
+                <p class="description">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut corporis laudantium voluptatem totam adipisci eos est numquam obcaecati, harum dolorum accusantium et libero quo. Minus incidunt excepturi perspiciatis officia deleniti!</p>
+              
+                
+
+                
+        </main>
+        
+       <!-- Right: Details -->
+    <div class="property-details">
+
+      <!-- Overview -->
+      <div class="detail-section">
+        <h3>Overview</h3>
+        <div class="overview-items">
+          <div class="overview-item"><strong>Property Type</strong> Shared House</div>
+          <div class="overview-item"><strong>Year Built</strong> 2022</div>
+          <div class="overview-item"><strong>Sqft</strong> 1850</div>
+          <div class="overview-item"><strong>Bedrooms</strong> 3</div>
+          <div class="overview-item"><strong>Bathrooms</strong> 2</div>
+          <div class="overview-item"><strong>Garage</strong> 1</div>
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div class="detail-section address">
+        <h3>Address</h3>
+        <p><strong>Street:</strong> 2450 Redwood Crest, 78731</p>
+        <p><strong>City:</strong> Austin</p>
+        <p><strong>State:</strong> Texas</p>
+        <p><strong>Country:</strong> United States</p>
+        <p><strong>Zip/Postal Code:</strong> 78731</p>
+      </div>
+
+      <!-- Description -->
+      <div class="detail-section description">
+        <h3>Description</h3>
+        <p>
+          Light and modern house, perfect for families. Featuring spacious living areas, large windows for natural light, and a cozy backyard. Located in a peaceful neighborhood with access to schools, shopping centers, and parks.
+        </p>
+      </div>
+
+      <!-- Details -->
+      <div class="detail-section">
+        <h3>Details</h3>
+        <div class="details-grid">
+          <div class="detail-item"><strong>Property ID</strong> MT125634</div>
+          <div class="detail-item"><strong>Property Size</strong> 1850 sq ft</div>
+          <div class="detail-item"><strong>Property Type</strong> Shared House</div>
+          <div class="detail-item"><strong>Status</strong> For Rent</div>
+          <div class="detail-item"><strong>Bedrooms</strong> 3</div>
+          <div class="detail-item"><strong>Bathrooms</strong> 2</div>
+        </div>
+      </div>
+
+      <!-- Features -->
+      <div class="detail-section">
+        <h3>Features</h3>
+        <div class="features-grid">
+          <div class="feature-item">❄️ Air Conditioning</div>
+          <div class="feature-item">🏋️‍♂️ Shared Gym</div>
+          <div class="feature-item">📺 TV Cable</div>
+          <div class="feature-item">🚗 Parking</div>
+          <div class="feature-item">🍳 Kitchen Appliances</div>
+          <div class="feature-item">🚿 Water Heater</div>
+          <div class="feature-item">🧺 Laundry</div>
+          <div class="feature-item">🎉 Club House</div>
+        </div>
+      </div>
+
+    </div>
+            </section>
+  
+
+<footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <figure>
+        <img src="./images/renting-high-resolution-logo-transparent.png" alt="Rentify-Logo"> 
+      </figure>                                                 
+      <p class="footer-title">Subscribe</p>
+      <p>Find your perfect ideal space with us</p>
+      <form class="subscribe-form">
+        <input type="email" placeholder="Enter your email" />
+        <button type="submit"><i class="fa fa-paper-plane"></i></button>
+        
+      </form>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Support</p>
+      <ul>
+        <li>Jaipur, Rajasthan INDIA.</li>
+        <li>QuickPick@gmail.com<li>
+        <li>+88015-88888-9999</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Account</p>
+      <ul>
+        <li><a href="userprofile.html">My Account</a></li>
+        <li><a href="./Auth/login.html">Login / Register</a></li>
+        <li><a href="productlisting.html">Listing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Quick Link</p>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="productlisting.html">Properties</a></li>
+        <li><a href="./Auth/login.html">Login</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+  
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Copyright Rentify 2025. All rights reserved</p>
+  </div>
+</footer>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/nav.js"></script>
+    <script src="./js/viewproduct.js"></script>
+</body>
+</html>

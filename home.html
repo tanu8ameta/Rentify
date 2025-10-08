@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/nav.css" />
+    <link rel="stylesheet" href="./css/index.css" />
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  </head>
+  <body>
+    <!-- NAVBAR -->
+  <nav class="navbar">
+  <figure class="logo">
+    <img src="./images/renting-high-resolution-logo-transparent.png" alt="logo" />
+  </figure>
+
+  <ul class="nav-links">
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Properties</a></li>
+    <li><a href="#">Login</a></li>
+    
+
+  </ul>
+
+  <div class="nav-icons">
+    <span class="user-icon" onclick="handleNavbar()"><i class="fa-solid fa-user"></i></span>
+
+    <div id="nav_pop" style="display: none">
+      <ul>
+        <li><a href="userprofile.html">Update Profile</a></li>
+        <li><a href="updatepass.html">Update Password</a></li>
+        <li><a href="">LOGOUT</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sidebar (mobile) -->
+  <div id="sidebar">
+    <button id="close_sidebar" onclick="handleHamburger()">✕</button>
+
+    <figure class="logo">
+      <img src="./images/renting-high-resolution-logo-transparent.png" alt="logo" />
+    </figure>
+
+    <ul class="nav-links">
+      <li><a href="home.html" class="active">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="productlisting.html">Properties</a></li>
+      <li><a href="./Auth/login.html">Login</a></li>
+      <li><a href="userprofile.html">Update profile</a></li>
+        <li><a href="updatepass.html">Update password</a></li>
+        <li><a href="updatepass.html">LOGOUT</a></li>
+    </ul>
+
+    <!-- <div class="nav-icons">
+      <span class="user-icon"><i class="fa-solid fa-user"></i></span>
+    </div> -->
+  </div>
+
+  <button class="btn-hamburger" onclick="handleHamburger()">&#9776;</button>
+</nav>
+
+    <!-- NAVBAR -->
+
+    <!-- HERO-SECTION -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="hero-text-container">
+          <h3 class="hero-text">Find Your Perfect Home, Hassle-Free</h3>
+          <p class="hero-desc">
+            Discover apartments, houses, and spaces that truly feel like
+            home.Discover apartments, houses, and spaces that truly feel like
+            home.
+          </p>
+        </div>
+        <div class="search-form-container">
+          <div class="search-type-container">
+            <div class="search-type-inner">
+              <button class="btn search-type-btn active">For Rent</button>
+              <button class="btn search-type-btn">For Sale</button>
+            </div>
+          </div>
+          <form action="#" class="search-form">
+            <fieldset class="search-input-container">
+              <label for="keyword">Keyword</label>
+              <input
+                type="text"
+                class="search-input"
+                placeholder="keyword"
+                id="keyword"
+              />
+            </fieldset>
+
+            <fieldset class="search-input-container">
+              <label for="propertytype">Property Type</label>
+              <select
+                name="propertytype"
+                class="search-input"
+                id="propertytype"
+              >
+                <option value="#">All Type</option>
+                <option value="">Apartment</option>
+                <option value="">Flat</option>
+                <option value="">PG</option>
+                <option value="">Villa</option>
+              </select>
+            </fieldset>
+
+            <fieldset class="search-input-container">
+              <label for="keyword">Locatin</label>
+              <input
+                type="text"
+                class="search-input"
+                placeholder="locatin"
+                id="locatin"
+              />
+            </fieldset>
+            <fieldset class="search-input-container">
+              <label for="keyword"></label>
+              <button class="search-form-btn btn btn-primary">
+                Find My Home
+              </button>
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE-PRPERTIES -->
+    <section class="section-main feature-properties-section">
+      <div class="feature-properties-container">
+        <div class="title-container">
+          <h5 class="subtitle">Featured Properties</h5>
+          <h2 class="title">Featured Properties Just For You</h2>
+        </div>
+
+        <div class="nested-section property-listing">
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+        </div>
+
+        <div class="nested-section property-listing">
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+        </div>
+
+        <div class="nested-section property-listing">
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+        </div>
+
+        <div class="nested-section property-listing">
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+
+          <section
+            class="property-card"
+            data-type="pg"
+            data-city="jaipur"
+            data-area="nirman nagar"
+          >
+            <img
+              class="property-img"
+              src="./images/bg-3.jpg"
+              alt="PG in Nirman Nagar"
+            />
+            <div class="card-body">
+              <h3>PG for Men — Nirman Nagar</h3>
+              <div class="locatin">
+                <i class="fa-solid fa-location-dot"></i> Jaipur — Nirman Nagar
+              </div>
+              <div class="short-description">
+                <i class="fa-solid fa-bed"></i>Single • Shared • Meals Available
+                • Free Wi-Fi
+              </div>
+              <div class="price">₹7,000 <span class="month"> /month</span></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE-SECTION -->
+
+    <section class="services-section">
+      <div class="services-container">
+        <div class="title-container">
+          <h5 class="subtitle">Our Services</h5>
+          <h2 class="title">What We Offer</h2>
+        </div>
+        <div class="services-content-container">
+          <div class="services-row">
+            <div class="services-col">
+              <div class="img-container">
+                <img src="./images/1.png" alt="" />
+              </div>
+            </div>
+            <div class="services-col">
+              <div class="text-container">
+                <h4>Buy A New Home</h4>
+                <p class="sub-desc">
+                  Simplify your home buying journey with expert guidance
+                </p>
+                <p class="desc">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Repellendus, error magni nulla, non reprehenderit minima
+                  eveniet distinctio unde autem ducimus exercitationem atque.
+                  Harum nesciunt, enim at corrupti libero possimus
+                  necessitatibus animi quas fugiat ex beatae quasi cumque
+                  quibusdam sint sequi esse porro deleniti magni ut sed
+                  obcaecati? Necessitatibus deserunt quisquam vitae pariatur
+                  mollitia ratione ducimus numquam molestiae quas! Facilis
+                  consequuntur quae dolor, nam laborum delectus ullam magni
+                  ratione distinctio blanditiis!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-row reverse">
+            <div class="services-col">
+              <div class="img-container">
+                <img src="./images/2.jpg" alt="" />
+              </div>
+            </div>
+            <div class="services-col">
+              <div class="text-container">
+                <h4>Sell a Home</h4>
+                <p class="sub-desc">
+                  Simplify your home buying journey with expert guidance
+                </p>
+                <p class="desc">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Repellendus, error magni nulla, libero possimus necessitatibus
+                  animi quas fugiat ex beatae quasi cumque quibusdam sint sequi
+                  esse porro deleniti magni ut sed obcaecati? Necessitatibus
+                  deserunt quisquam vitae pariatur mollitia ratione ducimus
+                  numquam molestiae quas! Facilis consequuntur quae dolor, nam
+                  laborum delectus ullam magni ratione distinctio blanditiis!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-row">
+            <div class="services-col">
+              <div class="img-container">
+                <img src="./images/3.jpg" alt="" />
+              </div>
+            </div>
+            <div class="services-col">
+              <div class="text-container">
+                <h4>Rent a Home</h4>
+                <p class="sub-desc">
+                  Simplify your home buying journey with expert guidance
+                </p>
+                <p class="desc">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Repellendus, error magni nulla, libero possimus necessitatibus
+                  animi quas fugiat ex beatae quasi cumque quibusdam sint sequi
+                  esse porro deleniti magni ut sed obcaecati? Necessitatibus
+                  deserunt quisquam vitae pariatur mollitia ratione ducimus
+                  numquam molestiae quas! Facilis consequuntur quae dolor, nam
+                  laborum delectus ullam magni ratione distinctio blanditiis!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION-3 -->
+    <section class="feature-section">
+      <div class="title-container">
+        <h5 class="subtitle">Our Services</h5>
+        <h2 class="title">What We Offer</h2>
+      </div>
+
+      <div class="nested-section key-features-container">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="./images/search.png" alt="" />
+          </div>
+          <div class="feature-body">
+            <h4 id="f1">See It Before You Visit</h4>
+            <p>
+              Verified listings with real photos, floorplans and optional 360°
+              virtual tours to eliminate surprises.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="./images/bag.png" alt="" />
+          </div>
+          <div class="feature-body">
+            <h4 id="f1">Book & Pay with Ease</h4>
+            <p>
+              Schedule visits, book instantly, and pay deposits or rent securely
+              — with digital receipts for every transaction.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="./images/key.png" alt="" />
+          </div>
+          <div class="feature-body">
+            <h4 id="f1">Stay Connected, Always</h4>
+            <p>
+              In-app chat and call options let tenants and owners communicate
+              directly — manage agreements and updates in one place.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img src="./images/home.png" alt="" />
+          </div>
+          <div class="feature-body">
+            <h4 id="f1">Find Your Perfect Home, Faster</h4>
+            <p>
+              Smart search with advanced filters for city, budget, amenities,
+              and sharing type — refine results in a click.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <figure>
+        <img src="./images/renting-high-resolution-logo-transparent.png" alt="Rentify-Logo"> 
+      </figure>                                                 
+      <p class="footer-title">Subscribe</p>
+      <p>Find your perfect ideal space with us</p>
+      <form class="subscribe-form">
+        <input type="email" placeholder="Enter your email" />
+        <button type="submit"><i class="fa fa-paper-plane"></i></button>
+        
+      </form>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Support</p>
+      <ul>
+        <li>Jaipur, Rajasthan INDIA.</li>
+        <li>QuickPick@gmail.com<li>
+        <li>+88015-88888-9999</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Account</p>
+      <ul>
+        <li><a href="userprofile.html">My Account</a></li>
+        <li><a href="./Auth/login.html">Login / Register</a></li>
+        <li><a href="productlisting.html">Listing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Quick Link</p>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="productlisting.html">Properties</a></li>
+        <li><a href="./Auth/login.html">Login</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+  
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Copyright Rentify 2025. All rights reserved</p>
+  </div>
+</footer>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/nav.js"></script>
+  </body>
+</html>
